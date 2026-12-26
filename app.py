@@ -540,6 +540,9 @@ with st.sidebar:
         type=["pdf", "docx", "txt", "md"],
         accept_multiple_files=True,
     )
+    st.caption(
+        f"ℹ️ Limite massimo: **{MAX_MB} MB** per file. I file più grandi vengono bloccati automaticamente."
+    )
 
     if uploaded_files:
         file_validi = []
