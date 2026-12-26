@@ -13,8 +13,10 @@ import streamlit as st
 # Silenzia gli avvisi non bloccanti di pypdf sui puntatori interni dei PDF
 logging.getLogger("pypdf").setLevel(logging.ERROR)
 
-st.set_page_config(page_title="RAG Chatbot Pro", page_icon="🧠", layout="centered")
-st.title("🧠 Chatbot RAG con OpenRouter")
+st.set_page_config(page_title="Fabio Rag Chatbot", page_icon="🧠", layout="centered")
+st.title("🧠 Fabio Rag Chatbot")
+#st.caption("Carica i documenti dal pannello a sinistra per iniziare a fare domande.")
+st.subheader("Carica i documenti dal pannello a sinistra per iniziare a fare domande.")
 
 BASE_URL_OR = "https://openrouter.ai/api/v1"
 HEADERS_OR = {
