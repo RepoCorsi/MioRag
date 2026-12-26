@@ -707,7 +707,7 @@ for msg in st.session_state.messages:
                 for f in msg["fonti"]:
                     st.caption(f)
 
-if prompt := st.chat_input("Fai una domanda sui tuoi documenti..."):
+if prompt := st.chat_input("Carica documenti e fai domande..."):
     if not api_key:
         st.warning("Configura la API Key di OpenRouter.")
         st.stop()
