@@ -59,7 +59,7 @@ DEFAULT_MOD_EMB = "qwen/qwen3-embedding-8b"
 DEFAULT_SOGLIA = 0.30
 DEFAULT_K = 8
 MAX_MESSAGGI_STORICO = 8  # Ultimi 4 scambi (utente + assistente) inviati al modello
-MAX_DOMANDE_OSPITE = 5       # Numero massimo di domande per sessione (non-admin)
+MAX_DOMANDE_OSPITE = 15       # Numero massimo di domande per sessione (non-admin)
 
 # Listino indicativo ($ per 1M di token) per stima costi
 TARIFFE_PER_MILIONE = {
