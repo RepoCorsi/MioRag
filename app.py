@@ -48,7 +48,7 @@ HEADERS_OR = {
     "HTTP-Referer": "https://streamlit.io",
     "X-Title": "Streamlit RAG Chatbot",
 }
-SOGLIA_TESTO_COMPLETO = 30000  # Caratteri totali sotto i quali si passa il testo intero
+SOGLIA_TESTO_COMPLETO = 120000  # Caratteri totali sotto i quali si passa il testo intero
 MAX_MB = 10
 MAX_BYTES = MAX_MB * 1024 * 1024
 
