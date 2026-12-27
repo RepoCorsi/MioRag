@@ -587,7 +587,7 @@ with st.sidebar:
 
     # Sezione sempre visibile a tutti
     #st.header("📚 Base di Conoscenza")
-    st.subheader("📚 Base di Conoscenza")
+    #st.subheader("📚 Base di Conoscenza")
     uploaded_files = st.file_uploader(
         f"Carica documenti (PDF, Word, TXT, MD — Max {MAX_MB} MB)",
         type=["pdf", "docx", "txt", "md"],
