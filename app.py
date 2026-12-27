@@ -41,7 +41,7 @@ st.markdown(
 st.title("Fabio Rag Chatbot 📑")
 #st.caption("Carica i documenti dal pannello a sinistra (o clicca su >> in alto a sinistra su mobile")
 #st.subheader("Carica i documenti dal pannello a sinistra (o clicca su >> in alto a sinistra su mobile")
-st.info("Carica i documenti dal pannello a sinistra (o clicca su >> in alto a sinistra su mobile"))
+st.info("Carica i documenti dal pannello a sinistra (o clicca su >> in alto a sinistra su mobile)")
 
 BASE_URL_OR = "https://openrouter.ai/api/v1"
 HEADERS_OR = {
