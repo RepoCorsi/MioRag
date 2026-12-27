@@ -373,6 +373,9 @@ def cerca_documenti(indice, query, api_key, k=8, soglia_minima=0.30):
             if aggiunti_semantici >= k:
                 break
 
+    # 3. Riordina i blocchi selezionati secondo l'ordine naturale del documento
+    risultati.sort(key=lambda d: (d["fonte"], d.get("chunk_idx", 0)))
+    
     return risultati
 
 
