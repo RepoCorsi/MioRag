@@ -14,7 +14,7 @@ import streamlit as st
 logging.getLogger("pypdf").setLevel(logging.ERROR)
 
 st.set_page_config(page_title="Fabio Rag Chatbot", page_icon="🧠", layout="centered")
-st.title("Fabio Rag Chatbot 📑")
+st.title("Fabio Rag Chatbot 🤖📑")
 #st.caption("Carica i documenti dal pannello a sinistra (o clicca su >> in alto a sinistra su mobile")
 #st.subheader("Carica i documenti dal pannello a sinistra (o clicca su >> in alto a sinistra su mobile")
 st.info("Carica i documenti dal pannello a sinistra (o clicca su >> in alto a sinistra su mobile")
