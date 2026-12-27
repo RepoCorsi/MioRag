@@ -245,7 +245,7 @@ def genera_embedding_con_fallback(client, testi, modello_primario):
 
 # 3. Indicizzazione documenti (con Modalità Testo Completo automatica sotto 30.000 caratteri)
 @st.cache_data(show_spinner=False, max_entries=10)
-def crea_indice_rag(files_data, api_key, modello_embedding, escludi_bibliografia=True):
+def crea_indice_rag(files_data, _api_key, modello_embedding, escludi_bibliografia=True):
     sezioni_estratte = []
     caratteri_totali = 0
 
@@ -277,7 +277,7 @@ def crea_indice_rag(files_data, api_key, modello_embedding, escludi_bibliografia
         }
 
     # Altrimenti procede con chunking e indicizzazione vettoriale
-    client = OpenAI(base_url=BASE_URL_OR, api_key=api_key)
+    client = OpenAI(base_url=BASE_URL_OR, api_key=_api_key)
     documenti = []
     for nome_file, bytes_file in files_data:
         idx_file = 0
