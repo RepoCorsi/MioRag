@@ -520,7 +520,8 @@ with st.sidebar:
 
     # Impostazioni visibili solo in modalità Admin (o se manca la API key nei Secrets)
     if st.session_state.is_admin or not chiave_segreta:
-        st.header("🔑 Configurazione")
+        #st.header("🔑 Configurazione")
+        st.subheader("🔑 Configurazione")
         if chiave_segreta:
             api_key = chiave_segreta
             st.success("API Key caricata dai Secrets 🔒")
