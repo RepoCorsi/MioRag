@@ -14,6 +14,30 @@ import streamlit as st
 logging.getLogger("pypdf").setLevel(logging.ERROR)
 
 st.set_page_config(page_title="Fabio Rag Chatbot", page_icon="🧠", layout="centered")
+
+st.markdown(
+    """
+    <style>
+        /* Riduce lo spazio vuoto in cima e ai lati della barra laterale */
+        section[data-testid="stSidebar"] .block-container {
+            padding-top: 1.2rem;
+            padding-bottom: 1rem;
+        }
+        /* Riduce la distanza verticale tra gli elementi nella sidebar */
+        section[data-testid="stSidebar"] [data-testid="stVerticalBlock"] {
+            gap: 0.55rem;
+        }
+        /* Rende compatte le linee di divisione (st.divider) */
+        section[data-testid="stSidebar"] hr {
+            margin-top: 0.5rem;
+            margin-bottom: 0.5rem;
+        }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+
+
 st.title("Fabio Rag Chatbot 📑")
 #st.caption("Carica i documenti dal pannello a sinistra (o clicca su >> in alto a sinistra su mobile")
 #st.subheader("Carica i documenti dal pannello a sinistra (o clicca su >> in alto a sinistra su mobile")
