@@ -649,7 +649,7 @@ with st.sidebar:
                     if indice_rag:
                         if indice_rag.get("modalita_completa"):
                             st.success(
-                                f"📖 Modalità Testo Completo attiva ({indice_rag['caratteri_totali']:,} caratteri ≤ 120000): nessun frammento verrà perso!"
+                                f"📖 Modalità Testo Completo attiva ({indice_rag['caratteri_totali']:,} caratteri ≤ 120000): lettura intero documento!"
                             )
                         else:
                             st.success(
