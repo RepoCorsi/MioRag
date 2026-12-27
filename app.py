@@ -673,7 +673,7 @@ with st.sidebar:
     else:
         st.metric("Token totali", f"{tot_token:,}")
 
-    st.divider()
+    #st.divider()
     if st.session_state.messages:
         #st.header("💾 Esporta Chat")
         st.subheader("💾 Esporta Chat")
