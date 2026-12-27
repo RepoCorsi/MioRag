@@ -585,7 +585,8 @@ with st.sidebar:
         num_blocchi = DEFAULT_K
 
     # Sezione sempre visibile a tutti
-    st.header("📚 Base di Conoscenza")
+    #st.header("📚 Base di Conoscenza")
+    st.subheader("📚 Base di Conoscenza")
     uploaded_files = st.file_uploader(
         f"Carica documenti (PDF, Word, TXT, MD — Max {MAX_MB} MB)",
         type=["pdf", "docx", "txt", "md"],
@@ -658,7 +659,8 @@ with st.sidebar:
                     st.error(f"Errore durante l'indicizzazione: {e}")
 
     st.divider()
-    st.header("📊 Consumo Sessione")
+    #st.header("📊 Consumo Sessione")
+    st.subheader("📊 Consumo Sessione")
     tot_token = (
         st.session_state.stats["prompt_tokens"]
         + st.session_state.stats["completion_tokens"]
@@ -672,7 +674,8 @@ with st.sidebar:
 
     st.divider()
     if st.session_state.messages:
-        st.header("💾 Esporta Chat")
+        #st.header("💾 Esporta Chat")
+        st.subheader("💾 Esporta Chat")
         col_md, col_pdf = st.columns(2)
         col_md.download_button(
             "📄 Markdown",
