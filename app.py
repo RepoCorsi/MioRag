@@ -246,7 +246,7 @@ def genera_embedding_con_fallback(client, testi, modello_primario):
     raise ultimo_errore
 
 
-# 3. Indicizzazione documenti (con Modalità Testo Completo automatica sotto 30.000 caratteri)
+# 3. Indicizzazione documenti (con Modalità Testo Completo automatica sotto 120.000 caratteri)
 @st.cache_data(show_spinner=False, max_entries=10)
 def crea_indice_rag(files_data, _api_key, modello_embedding, escludi_bibliografia=True):
     sezioni_estratte = []
@@ -268,7 +268,7 @@ def crea_indice_rag(files_data, _api_key, modello_embedding, escludi_bibliografi
     if not sezioni_estratte:
         return None
 
-    # Modalità Testo Completo: sotto i 30.000 caratteri non serve chunking né embedding
+    # Modalità Testo Completo: sotto i 120.000 caratteri non serve chunking né embedding
     if caratteri_totali <= SOGLIA_TESTO_COMPLETO:
         return {
             "modalita_completa": True,
@@ -572,7 +572,7 @@ with st.sidebar:
             max_value=0.90,
             value=DEFAULT_SOGLIA,
             step=0.05,
-            help="Scarta i blocchi di testo con similarità inferiore a questa soglia (usata solo oltre i 30.000 caratteri).",
+            help="Scarta i blocchi di testo con similarità inferiore a questa soglia (usata solo oltre i 120.000 caratteri).",
         )
 
         num_blocchi = st.slider(
@@ -581,7 +581,7 @@ with st.sidebar:
             max_value=12,
             value=DEFAULT_K,
             step=1,
-            help="Numero di passaggi pertinenti recuperati oltre all'intestazione (usato solo oltre i 30.000 caratteri).",
+            help="Numero di passaggi pertinenti recuperati oltre all'intestazione (usato solo oltre i 120.000 caratteri).",
         )
         st.divider()
     else:
