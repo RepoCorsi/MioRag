@@ -589,7 +589,7 @@ with st.sidebar:
     #st.header("📚 Base di Conoscenza")
     #st.subheader("📚 Base di Conoscenza")
     uploaded_files = st.file_uploader(
-        f"Carica documenti — Max {MAX_MB} MB",
+        f"Carica documenti pdf, docx, txt, md — Max {MAX_MB} MB",
         type=["pdf", "docx", "txt", "md"],
         accept_multiple_files=True,
     )
